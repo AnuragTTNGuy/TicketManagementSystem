@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+**/node_modules
 /.pnp
 .pnp.*
 .yarn/*
@@ -12,10 +13,14 @@
 
 # testing
 /coverage
+**/coverage
 
 # next.js
 /.next/
 /out/
+
+# local build artifacts
+ticket-management-api/dist/
 
 # production
 /build
